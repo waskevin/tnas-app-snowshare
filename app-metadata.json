@@ -8,6 +8,6 @@
     "linux/amd64",
     "linux/arm64"
   ],
-  "description": "snowshare container application prepared for TerraMaster TOS",
+  "description": "SnowShare is a self-hosted file, link, and paste sharing web application backed by PostgreSQL with persistent uploads.",
   "submission_status": "not_submitted"
 }
