@@ -22,8 +22,10 @@ snowshare 是一个可在自有 NAS 上运行的容器应用。
 ## Docker 运行示例
 
 ```bash
-docker run -d --name snowshare --restart unless-stopped -e TZ=Asia/Shanghai turodev/snowshare:1.5
+docker compose up -d
 ```
+
+The compose file follows the [upstream Docker deployment](https://github.com/TuroYT/snowshare#install-with-docker): PostgreSQL 16 stores the database, host port 10185 maps to the app's port 3000, and `./uploads` persists uploaded files. Set `POSTGRES_PASSWORD`, `NEXTAUTH_SECRET`, and `NEXTAUTH_URL` before production use.
 
 如应用提供 Web UI，请根据上游文档和镜像暴露端口配置 TOS 应用端口映射；不要直接复用系统保留端口。数据目录应映射到 NAS 应用数据目录，以便升级和备份。
 
