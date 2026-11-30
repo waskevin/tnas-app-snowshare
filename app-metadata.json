@@ -8,6 +8,5 @@
     "linux/amd64",
     "linux/arm64"
   ],
-  "description": "SnowShare is a self-hosted file, link, and paste sharing web application backed by PostgreSQL with persistent uploads.",
-  "submission_status": "submitted_pending_review"
+  "description": "SnowShare is a self-hosted file, link, and paste sharing web application backed by PostgreSQL with persistent uploads."
 }
